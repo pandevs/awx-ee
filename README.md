@@ -39,7 +39,7 @@ Los hooks viven en `.git/hooks`, que no se versiona: un clon sin este comando no
 tiene gate, y el push no avisa.
 
 ```bash
-gh workflow run build.yml --repo maurorosero/awx-ee --ref devel
+gh workflow run build.yml --repo pandevs/awx-ee --ref devel
 ```
 
 En local, con podman o docker instalado:
@@ -52,7 +52,7 @@ ansible-builder build -f execution-environment.yml -t awx-ee:local --container-r
 ## Usarla en AWX
 
 1. En AWX: **Administration → Execution Environments → Add**, con
-   `ghcr.io/maurorosero/awx-ee:latest` y una credencial de registro si el paquete
+   `ghcr.io/pandevs/awx-ee:latest` y una credencial de registro si el paquete
    queda privado.
 2. Asignarla en el *job template* del proyecto.
 3. En el proyecto, dejar activo **Update Revision on Launch**, o las collections
