@@ -1,6 +1,6 @@
 ---
 # Repositorio y workflow que construyen la imagen.
-ee_repo: maurorosero/awx-ee
+ee_repo: pandevs/awx-ee
 ee_workflow: build.yml
 ee_ref: main
 
@@ -21,7 +21,7 @@ ee_colecciones: ""
 ee_paquetes: ""
 
 # Sólo para ee_metodo=local.
-ee_imagen: "ghcr.io/maurorosero/awx-ee"
+ee_imagen: "ghcr.io/pandevs/awx-ee"
 ee_tag: latest
 ee_runtime: docker
 ee_publicar: false
